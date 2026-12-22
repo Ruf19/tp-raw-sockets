@@ -23,7 +23,7 @@ You do **not** need to edit `sender.c` or `receiver.c` on another computer. Just
 
 1. Clone the repository and compile:
    ```bash
-   git clone <YOUR_REPO_URL>
+   git clone https://github.com/Ruf19/tp-raw-sockets.git
    cd tp-raw-sockets
    make
    ```
